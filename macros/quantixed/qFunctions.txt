@@ -367,7 +367,7 @@ function mtgcomp()	{
 	}
 	for (i = 0; i < len; i ++)	{
 		labStr = d2s(i+1,0);
-		Dialog.addChoice(labStr, rowArray);
+		Dialog.addChoice(labStr, rowArray, rowArray[i]);
 	}
 	Dialog.addNumber("Row gap (px, default = 2 x grout):", grout);
 	Dialog.addNumber("dpi", res);

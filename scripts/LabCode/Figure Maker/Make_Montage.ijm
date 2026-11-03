@@ -34,9 +34,9 @@ macro "Make Montage" {
 		sliceNames = newArray(sliceMax);
 		for (i = 0; i < sliceMax; i++) {
 			if (ss > 1) {
-				setSlice(i + 1);
+				Stack.setSlice(i + 1);
 			} else if (ff > 1) {
-				setFrame(i + 1);
+				Stack.setFrame(i + 1);
 			}
 			sliceNames[i] = getMetadata("Label");
 		}
