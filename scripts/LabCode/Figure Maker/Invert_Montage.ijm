@@ -104,7 +104,7 @@ macro "Invert Montage Panels"	{
 				else if (sliceOrFrame == 2)
 					Stack.setFrame(j+1);
 				makeRectangle(xq,yq,ww,hh);
-				run("Invert");
+				run("Invert", "slice");
 				run("Select None");
 				// make border
 				if (colorChoice == true) {
