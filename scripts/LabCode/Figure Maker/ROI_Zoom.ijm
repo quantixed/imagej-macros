@@ -53,6 +53,16 @@ macro "Add ROI Zoom"	{
 		nPanel = nRow;
 		vChoice = "vert";
 	}
+
+	// routine will not work as intended:
+	// if we have a single image it could be a compiled montage with equal grout in rows and columns
+	// if the user inputs a compiled montage rather than a single montage
+	if (nCol == nRow || (nCol > 1 && nRow > 1)) {
+		print(title);
+		print("Montage has", nCol, "columns,", nRow, "rows. Panels are", ww, "x", hh, ". Grout is", grout);
+		print("Check input image - it should be a single montage");
+	}
+	
 	// ask what size ROI and expansion and corner
 	cornerArray = newArray("LB", "LT", "RB", "RT");
 	labels = newArray(nPanel);
